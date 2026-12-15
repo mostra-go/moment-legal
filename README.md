@@ -18,7 +18,7 @@ Android 앱 `com.mostra.moment`
 
 ## 모기 서바이브 (Mosquito Survive)
 
-Android 앱 `com.cmskorea.mosquito_survivor` — 한국어/English 전환 토글이 있는 문서입니다.
+Android 앱 `com.mostra.mosquito_survivor` — 한국어/English 전환 토글이 있는 문서입니다.
 
 | 파일 | 문서 |
 | --- | --- |
